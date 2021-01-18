@@ -36,3 +36,20 @@ Similar to the Gaze settings, this determines whether automatic blinking is enab
 - _Don't change_: The blink setting is left as-is.
 - _Enable_: While this modifier runs, blinking is enabled.
 - _Disable_: While this modifier runs, blinking is disabled.
+
+### Targets
+The _Add target_ button adds a new target. In the image below, three targets have been added.
+
+<a href="https://user-images.githubusercontent.com/65577279/104874682-7ebc6200-5921-11eb-9fb7-70fa17bccdfb.png"><img src="https://user-images.githubusercontent.com/65577279/104874682-7ebc6200-5921-11eb-9fb7-70fa17bccdfb.png" height="400"></a>
+
+There are three different types of eye targets: Rigidbody, Constant and Random.
+
+#### Rigidbody target
+<a href="https://user-images.githubusercontent.com/65577279/104874845-e1156280-5921-11eb-928a-1f6f222f4df9.png"><img src="https://user-images.githubusercontent.com/65577279/104874845-e1156280-5921-11eb-928a-1f6f222f4df9.png" height="400"></a>
+
+A rigidbody target will move the eye target to the position of the selected rigidbody, following it if it moves. An offset can be added.
+
+#### Constant target
+<a href="https://user-images.githubusercontent.com/65577279/104874998-38b3ce00-5922-11eb-9dd3-d61d98a92616.png"><img src="https://user-images.githubusercontent.com/65577279/104874998-38b3ce00-5922-11eb-9dd3-d61d98a92616.png" height="400"></a>
+
+A constant target is 

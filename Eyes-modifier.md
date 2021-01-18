@@ -52,4 +52,27 @@ A rigidbody target will move the eye target to the position of the selected rigi
 #### Constant target
 <a href="https://user-images.githubusercontent.com/65577279/104874998-38b3ce00-5922-11eb-9dd3-d61d98a92616.png"><img src="https://user-images.githubusercontent.com/65577279/104874998-38b3ce00-5922-11eb-9dd3-d61d98a92616.png" height="400"></a>
 
-A constant target is 
+TODO
+
+#### Random target
+<a href="https://user-images.githubusercontent.com/65577279/104876001-b4af1580-5924-11eb-903b-c9e44328998e.png"><img src="https://user-images.githubusercontent.com/65577279/104876001-b4af1580-5924-11eb-903b-c9e44328998e.png" height="400"></a>
+
+A random target defines an rectangular area within which the eye target position can move. An inner area can also be defined that will be avoided. The area's coordinates ("reference" below) can be relative to any atom.
+
+- _Distance_: Distance between the reference and the area, in the direction the reference is facing.
+- _Offset_: Offset of the area relative to the reference.
+- _Range_ : Size of the area.
+- _Avoid range_: Size of an inner rectangle that will never be selected as a target.
+
+#### Previews
+<a href="https://user-images.githubusercontent.com/65577279/104876201-30a95d80-5925-11eb-896a-31405b0db0eb.png"><img src="https://user-images.githubusercontent.com/65577279/104876201-30a95d80-5925-11eb-896a-31405b0db0eb.png" height="400"></a>
+
+It can be difficult to visualise exactly where the targets are in relation to a Person atom. Checking _Show previews_ will show visual aids for each target in the modifier.
+
+<a href="https://user-images.githubusercontent.com/65577279/104876453-b927fe00-5925-11eb-8278-657e78adcb1f.png"><img src="https://user-images.githubusercontent.com/65577279/104876453-b927fe00-5925-11eb-8278-657e78adcb1f.png" height="400"></a>
+
+The large sphere is where the current target wants to position the eyes. The smaller sphere is where the eye target _actually_ is, taking the minimum distance into account. If the target is farther than the minimum distance, the large and small spheres will be in the same position.
+
+<a href="https://user-images.githubusercontent.com/65577279/104876729-43706200-5926-11eb-8ccd-6e311f79b5ad.png"><img src="https://user-images.githubusercontent.com/65577279/104876729-43706200-5926-11eb-8ccd-6e311f79b5ad.png" height="400"></a>
+
+For random targets, the blue rectangle represents the range and the red rectangle is the avoid area. The blue sphere is the current random target. Every time the modifier looks for a new target, it will pick one at random within the blue area.

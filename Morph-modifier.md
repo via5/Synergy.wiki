@@ -6,16 +6,18 @@ A morph modifier drives one or more morphs.
 - _Morph progression_: Defines how multiple morphs are handled:
   - _Natural_: Drives all morphs randomly based on a master duration and delay.
   - _Concurrent_: Drives all morphs at the same time based on the modifier duration.
-  - _Sequential_: Drives morphs one at a time in order based on the modifier duration.
-  - _Random_: Drives morphs one at a time randomly. Morphs are shuffled before every round. If there is more than one morph, it is guaranteed that the same morph will not be executed twice in a row.
+  - _Sequential_: Drives morphs one at a time in order based on the modifier duration. Each morph is driven once per duration.
+  - _Random_: Drives morphs one at a time randomly. Morphs are shuffled before every round. If there is more than one morph, it is guaranteed that the same morph will not be executed twice in a row. Each morph is driven once per duration.
 
 #### Natural progression
-The natural progression has a master duration and delay. Each morph will be given its own copy of the master duration and delay so that they will be driven concurrently.
+<a href="https://user-images.githubusercontent.com/65577279/104871833-22a20f80-591a-11eb-9a04-5a51b05b9f27.png"><img src="https://user-images.githubusercontent.com/65577279/104871833-22a20f80-591a-11eb-9a04-5a51b05b9f27.png" height="400"></a>
+
+The natural progression has a master duration and delay. Each morph will be given its own copy of the master duration and delay so that they will be driven concurrently. Note the _Natural duration_ and _Natural delay_ buttons, independent of the modifier's own duration. With a natural progression, the modifier duration is mostly irrelevant, although it can act as a minimum time for which this modifier has to run.
 
 #### Ordered progressions (sequential and random)
 Ordered progressions have an additional setting _Hold halfway_. When unchecked, each morph will be driven from 0% to 100%, then back to 0% before moving to the next morph. When checked, a morph will be driven to 100% and held at this position while the subsequent morphs are handled. Once all morphs have been handled, they will be driven back to 0% in reverse order.
 
-All the morphs will have completed their movement at the end of the modifier's duration.
+The modifier will move to the next morph every time its duration finishes.
 
 #### Adding morphs
 The _Morphs_ button at the bottom expands to a morph selection section.

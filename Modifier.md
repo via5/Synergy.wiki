@@ -43,6 +43,12 @@ A modifier has a _duration_, which is used to drive its parameters. Typically, t
 ### Unsynced modifiers
 <a href="https://user-images.githubusercontent.com/65577279/104870979-dc4bb100-5917-11eb-8b5d-d2f23bc5bd85.png"><img src="https://user-images.githubusercontent.com/65577279/104870979-dc4bb100-5917-11eb-8b5d-d2f23bc5bd85.png" height="400"></a>
 
+An unsynced modifier has its own [[duration|Duration]] and [[delay|Delay]], independent of its parent step.
+
+- _Copy to other unsynced_: Copies the duration and delay to all other unsynced modifiers in this step.
+- _Sync all to this_: Changes the sync type of all the other modifiers in this step to _Other modifier_ and syncs them with this modifier.
+
+### Using unsynced modifiers
 Synergy has several options to manage unsynced modifiers because they are a great way of adding secondary movements. For example, a regular hip thrust works well with random, unsynchronised head movements such as slow rotations. There are three ways of achieving this:
 
  - Concurrent steps: The hip thrust and head movements can be added to two independent steps if the [step progression](Step#progression) is set to _concurrent_. The hip step can have a steady, fast rhythm, while the head step can have a slower, random duration. However, this makes it impossible to add a _second_ set of animations that executes after some time since it would execute concurrently. The various head movements like forces and rotations would also all be synchronised with each other since they're all in the same step. Head movements look better if they're all allowed to run independently and randomly.

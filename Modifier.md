@@ -18,6 +18,13 @@ The name of a modifier cannot currently be changed manually. It is automatically
 - _EY_: Eyes
 - _S_ : Storable
 
+### List of modifier types
+- [[Rigidbody|Rigidbody modifier]]
+- [[Morph|Morph modifier]]
+- [[Light|Light modifier]]
+- [[Audio|Audio modifier]]
+- [[Eyes|Eyes modifier]]
+- [[Storable|Storable modifier]]
 
 ### Synchronisation
 Once a modifier type has been selected, a new item _Sync_ appears under it.

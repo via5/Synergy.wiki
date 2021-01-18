@@ -1,5 +1,6 @@
-
 ## Step
+
+<a href="https://user-images.githubusercontent.com/65577279/104870438-81fe2080-5916-11eb-8031-966a6e77087d.png"><img src="https://user-images.githubusercontent.com/65577279/104870438-81fe2080-5916-11eb-8031-966a6e77087d.png" height="400"></a>
 
 ### Progression
 Steps are normally executed sequentially, but the progression type can be changed from the _Step progression_ list.
@@ -7,6 +8,12 @@ Steps are normally executed sequentially, but the progression type can be change
  - _Sequential_: Steps are executed one after the other.
  - _Random_: Steps are shuffled before every round. If there is more than one step, it is guaranteed that the same step will not be executed twice in a row.
  - _Concurrent_: Steps are all executed at the same time. This is equivalent to having one step with all the modifiers, but can be useful to better organise the modifiers.
+
+### Step controls
+- _Step enabled_: When unchecked, the step will never run.
+- _Disable other steps_: Enables this step and disables all the other steps.
+- _Enable all steps_: Enables all steps. Really.
+- _Step paused_: Pauses the step where it currently is in its duration and disables it. Useful when testing half moves.
 
 ### Half move
 A step is typically considered finished when its duration has elapsed completely, after which the next step is executed. When _Half move_ is enabled, a step will only execute up to half its duration before going to the next step. Once all steps have finished executing, Synergy will complete any half-move step in reverse order before doing the next round.

@@ -8,3 +8,5 @@ Movements have _minimum_ and _maximum_ values that are used to drive various obj
 The _range_ is used to generate random values. For example, if the _minimum_ is 5 and the random range is 1, then the actual minimum will be randomised between 4 and 6 inclusively. If 0, the value is always exact.
 
 _Change interval_ is the time in seconds before a new random value is generated. If 0, the value is randomised every time it is used.
+
+_Randomize half_ divides the movement by two and sets the random range to the same value. For example, if the movement is 100, it becomes 50 and the random range is also set to 50.

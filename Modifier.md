@@ -1,4 +1,3 @@
-## Modifier
 A modifier drives either a rigidbody, a morph, a light or audio. Some controls are available regardless:
 
 <a href="https://user-images.githubusercontent.com/65577279/104866740-47dc5100-590d-11eb-8e36-43519715885b.png"><img src="https://user-images.githubusercontent.com/65577279/104866740-47dc5100-590d-11eb-8e36-43519715885b.png" height="400"></a>
@@ -18,7 +17,7 @@ The name of a modifier cannot currently be changed manually. It is automatically
 - _EY_: Eyes
 - _S_ : Storable
 
-### List of modifier types
+## List of modifier types
 - [[Rigidbody|Rigidbody modifier]]
 - [[Morph|Morph modifier]]
 - [[Light|Light modifier]]
@@ -26,7 +25,7 @@ The name of a modifier cannot currently be changed manually. It is automatically
 - [[Eyes|Eyes modifier]]
 - [[Storable|Storable modifier]]
 
-### Synchronisation
+## Synchronisation
 Once a modifier type has been selected, a new item _Sync_ appears under it.
 
 <a href="https://user-images.githubusercontent.com/65577279/104866889-9ee22600-590d-11eb-9fc8-a2f5f2fea289.png"><img src="https://user-images.githubusercontent.com/65577279/104866889-9ee22600-590d-11eb-9fc8-a2f5f2fea289.png" height="400"></a>
@@ -38,8 +37,12 @@ A modifier has a _duration_, which is used to drive its parameters. Typically, t
 - _Other modifier_: Uses whatever duration the selected modifier uses.
 - _Unsynced_: The modifier has its own duration and delay, independent of the step.
 
+### Other modifier
+<a href="https://user-images.githubusercontent.com/65577279/104870931-bfaf7900-5917-11eb-8516-28589e44beaa.png"><img src="https://user-images.githubusercontent.com/65577279/104870931-bfaf7900-5917-11eb-8516-28589e44beaa.png" height="400"></a>
 
 ### Unsynced modifiers
+<a href="https://user-images.githubusercontent.com/65577279/104870979-dc4bb100-5917-11eb-8b5d-d2f23bc5bd85.png"><img src="https://user-images.githubusercontent.com/65577279/104870979-dc4bb100-5917-11eb-8b5d-d2f23bc5bd85.png" height="400"></a>
+
 Synergy has several options to manage unsynced modifiers because they are a great way of adding secondary movements. For example, a regular hip thrust works well with random, unsynchronised head movements such as slow rotations. There are three ways of achieving this:
 
  - Concurrent steps: The hip thrust and head movements can be added to two independent steps if the [step progression](Step#progression) is set to _concurrent_. The hip step can have a steady, fast rhythm, while the head step can have a slower, random duration. However, this makes it impossible to add a _second_ set of animations that executes after some time since it would execute concurrently. The various head movements like forces and rotations would also all be synchronised with each other since they're all in the same step. Head movements look better if they're all allowed to run independently and randomly.

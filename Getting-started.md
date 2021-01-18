@@ -1,19 +1,19 @@
 ## Getting started
 You can add the plugin on a Person or on any atom. Synergy doesn't really care where it's added. Adding it to a Person will automatically use that Person by default anywhere Synergy needs an atom, that's all. All atoms in a scene can be controlled from one plugin instance.
 
-After the plugin has been added, the user interface is empty. _Insert step after_ or _before_ will add a new step. When there are no steps, both are equivalent.
+After the plugin has been added, the user interface is empty. _Insert step after_ or _before_ will add a new [[step|Step]]. When there are no steps, both are equivalent.
 
 <a href="https://user-images.githubusercontent.com/65577279/104861607-8a4a6180-58fe-11eb-9217-e02664737657.png"><img src="https://user-images.githubusercontent.com/65577279/104861607-8a4a6180-58fe-11eb-9217-e02664737657.png" width="300"></a>
 
-Once a step has been added, _Add modifier_ will add a new modifier in this step.
+Once a step has been added, _Add modifier_ will add a new [[modifier|Modifier]] in this step.
 
 <a href="https://user-images.githubusercontent.com/65577279/104861611-8b7b8e80-58fe-11eb-8923-4545bd7543e2.png"><img src="https://user-images.githubusercontent.com/65577279/104861611-8b7b8e80-58fe-11eb-8923-4545bd7543e2.png" width="300"></a>
 
-Synergy now has one step and one modifier in this step. When there are more than one step, or more than one modifier in the selected step, the lists at the top can be used to switch betweem them.
+Synergy now has one step and one modifier in this step. When there are more than one step, or more than one modifier in the selected step, the lists at the top can be used to switch between them.
 
 <a href="https://user-images.githubusercontent.com/65577279/104861612-8cacbb80-58fe-11eb-8404-6fcfa28e6450.png"><img src="https://user-images.githubusercontent.com/65577279/104861612-8cacbb80-58fe-11eb-8404-6fcfa28e6450.png" width="300"></a>
 
-The left side is used to configure the step. The right side configures a modifier. Other steps or modifiers can be added using the buttons below the lists.
+The left side is used to configure the [[step|Step]]. The right side configures a [[modifier|Modifier]]. Other steps or modifiers can be added using the buttons below the lists.
 
 Adding steps:
 

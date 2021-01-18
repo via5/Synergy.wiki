@@ -1,5 +1,3 @@
-## Step
-
 <a href="https://user-images.githubusercontent.com/65577279/104870438-81fe2080-5916-11eb-8031-966a6e77087d.png"><img src="https://user-images.githubusercontent.com/65577279/104870438-81fe2080-5916-11eb-8031-966a6e77087d.png" height="400"></a>
 
 ### Progression

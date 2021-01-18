@@ -42,3 +42,21 @@ Some widgets are used extensively in Synergy:
 - Confirm button: a combination of a checkbox and a button. Used to confirm destructive operations, such as deleting steps. Check the checkbox first to make the button available to click.
 
   <img src="https://user-images.githubusercontent.com/65577279/104861868-781cf300-58ff-11eb-87fc-abb5638d68a3.png">
+
+### Simple head animation
+ 1. Add `Synergy.cslist` to a Person atom.
+ 2. Insert a new step.
+ 3. In this step, add a new modifier.
+ 4. Scroll down and click the _Duration_ button on the left to expand it. This controls how long the step will run.
+ 5. Change _Duration_ from 1 second to 2 second.
+
+Now to set up the modifier.
+
+ 6. On the right, set the _Type_ of the modifier to _Rigidbody_. A rigidbody modifier applies forces or torque to body parts.
+ 7. Note that the _Atom_ field automatically selects the atom that contains the plugin. If there are other Person atoms in the scene, another one may be selected here.
+ 8. Select _head_ as the _Receiver_. The receiver is the body part that is controlled by the modifier.
+ 9. Scroll down. Set _Minimum_ to -100 and _Maximum_ to 100. These are forces applied to the head.
+
+The Person's head should now be moving left to right every two seconds.
+
+<a href="https://user-images.githubusercontent.com/65577279/104863926-8110c300-5905-11eb-9cbd-8a72a19c2223.png"><img src="https://user-images.githubusercontent.com/65577279/104863926-8110c300-5905-11eb-9cbd-8a72a19c2223.png" height="500"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://user-images.githubusercontent.com/65577279/104864190-4d826880-5906-11eb-936e-ab8321785076.gif"><img src="https://user-images.githubusercontent.com/65577279/104864190-4d826880-5906-11eb-936e-ab8321785076.gif"></a>
